@@ -1,0 +1,6 @@
+{
+  "name": "PatasExpert",
+  "description": "Protocolo de 12 Dias Para Ensinar Seu Cachorro a Fazer Xixi e Cocô no Lugar Certo. Método passo a passo com reforço positivo, sem agressões ou punições.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
